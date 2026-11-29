@@ -150,13 +150,13 @@
     {
       "name": "Programming & Data｜程式開發與資料分析",
       "keywords": [
-        "Python / Java、JavaScript / HTML / CSS",
-        "Vue / React 元件化開發與介面調試",
+        "Python、JavaScript / HTML / CSS",
+        "Vue 元件化開發與介面調試",
         "SQL 資料操作、REST API 串接",
         "Pandas / Scikit-learn 資料清洗與分析",
         "機器學習、自然語言處理實作",
         "LLM Prompt 誤差標註與 Benchmark 復現",
-        "Git 版本控管 / Jira 專案協作 / Docker 環境搭建",
+        "Git 版本控管、Docker 容器化部署（NAS 實機）",
         "Colab / VS Code 開發工具、模型訓練與可視化",
         "Windows / Linux 跨平台環境"
       ]
